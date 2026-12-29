@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Read &amp; Study the Bible — Free Printable Chapter Study Guides</title>
+<meta name="description" content="Download free, ink-friendly printable chapter-by-chapter Bible study guides with verse recaps, Strong's word studies, TSK cross-references, journaling margins, and active recall checks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #140E0A;
+    --bg-card: #FAF6EE;
+    --ink: #1E1712;
+    --muted: #5C4D40;
+    --gold: #C8932B;
+    --gold-light: #F5D689;
+    --emerald: #1D5C43;
+    --emerald-hover: #164834;
+    --border: #DDD0B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #F4EFE6;
+    color: var(--ink);
+    font-family: 'Lora', Georgia, serif;
+    line-height: 1.55;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: radial-gradient(ellipse at top, #2B1D14 0%, #140E0A 72%);
+    color: #FAF6EE;
+    padding: 46px 20px 40px;
+    text-align: center;
+    border-bottom: 3px solid var(--gold);
+  }
+  .eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 0.84rem;
+    letter-spacing: 0.18em;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.85rem, 4.2vw, 3rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #FFFDF7;
+    margin-bottom: 10px;
+  }
+  .subtitle {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+    color: #E5D7BF;
+    max-width: 720px;
+    margin: 0 auto 22px;
+  }
+  .cta-row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn-yt {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--gold);
+    color: #16100C;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    padding: 11px 22px;
+    border-radius: 999px;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .btn-yt:hover { background: var(--gold-light); transform: translateY(-1px); }
+  main {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+    flex: 1;
+  }
+  .controls {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(30, 23, 18, 0.05);
+  }
+  .search-box {
+    flex: 1 1 260px;
+    padding: 11px 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: 'Lora', serif;
+    font-size: 0.96rem;
+    background: #FFFDF9;
+    color: var(--ink);
+  }
+  .search-box:focus { outline: 2px solid var(--gold); border-color: transparent; }
+  .pill-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pill {
+    border: 1px solid var(--border);
+    background: #FFFDF9;
+    color: var(--muted);
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 9px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  .pill.active { background: var(--emerald); color: #FFFDF7; border-color: var(--emerald); }
+  select.book-select {
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #FFFDF9;
+    color: var(--ink);
+    font-family: 'Lora', serif;
+    font-size: 0.92rem;
+    min-width: 175px;
+  }
+  .stats {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 18px;
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--gold);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 14px rgba(30, 23, 18, 0.05);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(30, 23, 18, 0.09); }
+  .card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    color: #9A6B16;
+    margin-bottom: 6px;
+  }
+  .card h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.24rem;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  .card-sub {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 1.08rem;
+    color: var(--emerald);
+    margin-bottom: 10px;
+  }
+  .card-idea {
+    font-size: 0.91rem;
+    color: var(--muted);
+    flex: 1;
+    margin-bottom: 16px;
+  }
+  .card-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .btn-pdf {
+    flex: 1;
+    text-align: center;
+    background: var(--emerald);
+    color: #FFFDF7;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 10px 12px;
+    border-radius: 9px;
+    transition: background .15s ease;
+  }
+  .btn-pdf:hover { background: var(--emerald-hover); }
+  .btn-watch {
+    text-align: center;
+    background: #EFE7D8;
+    color: var(--ink);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 10px 12px;
+    border-radius: 9px;
+    transition: background .15s ease;
+  }
+  .btn-watch:hover { background: #E5D9C3; }
+  .empty {
+    text-align: center;
+    padding: 48px 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    color: var(--muted);
+  }
+  footer {
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 0.84rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    background: #EFE9DD;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">FREE PRINTABLE WORKSHEETS &amp; JOURNALING NOTES</div>
+  <h1>READ &amp; STUDY THE BIBLE</h1>
+  <p class="subtitle">Download ink-friendly US Letter study guides to follow along as you listen, jot down how God speaks to you, and review anytime.</p>
+  <div class="cta-row">
+    <a class="btn-yt" href="https://www.youtube.com/@ReadAndStudyTheBible?sub_confirmation=1" target="_blank" rel="noopener">
+      &#9654; Watch Daily Studies on YouTube
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="controls">
+    <input id="q" class="search-box" type="search" placeholder="Search book, chapter, topic, or big idea (e.g. Genesis 1, John)..." aria-label="Search study guides">
+    <div class="pill-group" role="group" aria-label="Filter by Testament">
+      <button class="pill active" data-t="ALL">All Books</button>
+      <button class="pill" data-t="OT">Old Testament</button>
+      <button class="pill" data-t="NT">New Testament</button>
+    </div>
+    <select id="bookFilter" class="book-select" aria-label="Jump to Book">
+      <option value="ALL">All Available Books</option>
+    </select>
+  </div>
+
+  <div class="stats">
+    <span id="countLabel">Loading study guides...</span>
+    <span>Grounded in 1769 KJV &bull; Jamieson&ndash;Fausset&ndash;Brown (1871) &bull; Strong&rsquo;s &bull; TSK</span>
+  </div>
+
+  <div id="grid" class="grid"></div>
+</main>
+
+<footer>
+  &copy; Read &amp; Study the Bible (<a href="https://www.youtube.com/@ReadAndStudyTheBible" target="_blank" rel="noopener" style="color:#1D5C43;text-decoration:none;font-weight:600;">@ReadAndStudyTheBible</a>) &bull; Free for personal, family, and small-group Bible study.
+</footer>
+
+<script>
+(function() {
+  const showFuture = new URLSearchParams(window.location.search).get('preview') === '1';
+  const todayEST = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+  let allGuides = [];
+  let activeTestament = 'ALL';
+
+  const qEl = document.getElementById('q');
+  const bookEl = document.getElementById('bookFilter');
+  const gridEl = document.getElementById('grid');
+  const countEl = document.getElementById('countLabel');
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function populateBooks(list) {
+    const cur = bookEl.value;
+    const seen = new Map();
+    list.forEach(g => { if (!seen.has(g.book)) seen.set(g.book, g.book_num || 99); });
+    const sorted = [...seen.entries()].sort((a, b) => a[1] - b[1]);
+    bookEl.innerHTML = '<option value="ALL">All Available Books</option>' +
+      sorted.map(([bk]) => `<option value="${esc(bk)}">${esc(bk)}</option>`).join('');
+    if ([...seen.keys()].includes(cur)) bookEl.value = cur;
+  }
+
+  function render() {
+    const q = qEl.value.trim().toLowerCase();
+    const bk = bookEl.value;
+    const filtered = allGuides.filter(g => {
+      if (activeTestament !== 'ALL' && g.testament !== activeTestament) return false;
+      if (bk !== 'ALL' && g.book !== bk) return false;
+      if (!q) return true;
+      const hay = `${g.book} chapter ${g.chapter} ${g.book} ${g.chapter} ${g.chapter_title || ''} ${g.big_idea || ''}`.toLowerCase();
+      return hay.includes(q);
+    });
+
+    countEl.textContent = filtered.length === 1
+      ? 'Showing 1 printable chapter study guide'
+      : `Showing ${filtered.length} printable chapter study guides`;
+
+    if (!filtered.length) {
+      gridEl.innerHTML = '<div class="empty" style="grid-column:1/-1;">No study guides match your filter yet. Check back each morning as new chapters publish!</div>';
+      return;
+    }
+
+    gridEl.innerHTML = filtered.map(g => {
+      const watchBtn = g.youtube_url
+        ? `<a class="btn-watch" href="${esc(g.youtube_url)}" target="_blank" rel="noopener">&#9654; Watch</a>`
+        : '';
+      return `
+        <article class="card">
+          <div class="card-meta">
+            <span>${esc(g.testament === 'OT' ? 'OLD TESTAMENT' : 'NEW TESTAMENT')}</span>
+            <span>${g.verse_count ? esc(g.verse_count) + ' VERSES' : 'US LETTER PDF'}</span>
+          </div>
+          <h2>${esc(g.book)} Chapter ${esc(g.chapter)}</h2>
+          ${g.chapter_title ? `<div class="card-sub">&ldquo;${esc(g.chapter_title)}&rdquo;</div>` : ''}
+          <p class="card-idea">${esc(g.big_idea || 'Verse-by-verse study notes, Strong’s word studies, TSK cross-references, personal notes margin, and active recall review.')}</p>
+          <div class="card-actions">
+            <a class="btn-pdf" href="${esc(g.pdf_path)}" target="_blank" rel="noopener">&#128196; Print / Download PDF</a>
+            ${watchBtn}
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  document.querySelectorAll('.pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeTestament = btn.dataset.t;
+      render();
+    });
+  });
+  qEl.addEventListener('input', render);
+  bookEl.addEventListener('change', render);
+
+  fetch('guides.json?v=' + Date.now())
+    .then(r => r.ok ? r.json() : { guides: [] })
+    .then(data => {
+      const raw = Array.isArray(data) ? data : (data.guides || []);
+      allGuides = raw
+        .filter(g => showFuture || !g.publish_date || g.publish_date <= todayEST)
+        .sort((a, b) => (a.book_num - b.book_num) || (a.chapter - b.chapter));
+      populateBooks(allGuides);
+      render();
+    })
+    .catch(() => {
+      countEl.textContent = 'Library initializing...';
+      gridEl.innerHTML = '<div class="empty" style="grid-column:1/-1;">New printable chapter study guides are being prepared. Check back soon!</div>';
+    });
+})();
+</script>
+</body>
+</html>

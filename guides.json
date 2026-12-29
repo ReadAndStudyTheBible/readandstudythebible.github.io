@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-29T13:04:20.420590-05:00",
+  "guides": [
+    {
+      "id": "john_ch001",
+      "book": "John",
+      "book_num": 43,
+      "testament": "NT",
+      "chapter": 1,
+      "chapter_title": "The Word Made Flesh",
+      "big_idea": "Jesus Christ is the eternal Creator who became flesh to reveal God and take away sin.",
+      "verse_count": 51,
+      "pdf_path": "guides/John/John_Chapter_01_Study_Guide.pdf",
+      "publish_date": "",
+      "youtube_url": ""
+    }
+  ]
+}
