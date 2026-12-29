@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-29T15:56:18.941269-05:00",
+  "updated_at": "2026-12-29T18:42:26.812785-05:00",
   "guides": [
+    {
+      "id": "genesis_ch001",
+      "book": "Genesis",
+      "book_num": 1,
+      "testament": "OT",
+      "chapter": 1,
+      "chapter_title": "The Grand Work of Creation",
+      "big_idea": "God sovereignly forms and fills the universe by His authoritative, omnipotent spoken word.",
+      "verse_count": 31,
+      "pdf_path": "guides/Genesis/Genesis_Chapter_01_Study_Guide.pdf",
+      "publish_date": "2027-01-01",
+      "youtube_url": ""
+    },
     {
       "id": "john_ch001",
       "book": "John",
