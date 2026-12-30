@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:51:06.141647-05:00",
+  "updated_at": "2026-12-30T16:03:59.648802-05:00",
   "guides": [
     {
       "id": "genesis_ch001",
@@ -25,7 +25,7 @@
       "verse_count": 25,
       "pdf_path": "guides/Genesis/Genesis_Chapter_02_Study_Guide.pdf",
       "publish_date": "2027-01-02",
-      "youtube_url": ""
+      "youtube_url": "https://youtu.be/phjq1ajzLEQ"
     },
     {
       "id": "genesis_ch003",
