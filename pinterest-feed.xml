@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Read &amp; Study the Bible — Free Printable Chapter Study Guides</title>
+    <link>https://readandstudythebible.github.io/</link>
+    <atom:link href="https://readandstudythebible.github.io/pinterest-feed.xml" rel="self" type="application/rss+xml" />
+    <description>Free ink-friendly printable chapter-by-chapter 1769 KJV Bible study guides with Strong's word studies, TSK cross-references, active recall checks, and daily read-along videos.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <item>
+      <title>John Chapter 1: The Word Made Flesh | Free Printable Bible Study Guide (PDF)</title>
+      <link>https://readandstudythebible.github.io/?study=john_ch001</link>
+      <guid isPermaLink="true">https://readandstudythebible.github.io/?study=john_ch001</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 -0500</pubDate>
+      <description>Download the free ink-friendly printable John Chapter 1 Bible study guide &amp; journaling worksheet (1769 KJV). Jesus Christ is the eternal Creator who became flesh to reveal God and take away sin. Includes verse-by-verse recaps (Jamieson–Fausset–Brown), Strong&apos;s Greek word studies, TSK cross-references, active recall checks, and a companion read-along study video.</description>
+      <enclosure url="https://readandstudythebible.github.io/pins/John/john_ch001_pin.jpg" length="344042" type="image/jpeg" />
+      <media:content url="https://readandstudythebible.github.io/pins/John/john_ch001_pin.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Genesis Chapter 1: The Grand Work of Creation | Free Printable Bible Study Guide (PDF)</title>
+      <link>https://readandstudythebible.github.io/?study=genesis_ch001</link>
+      <guid isPermaLink="true">https://readandstudythebible.github.io/?study=genesis_ch001</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 -0500</pubDate>
+      <description>Download the free ink-friendly printable Genesis Chapter 1 Bible study guide &amp; journaling worksheet (1769 KJV). God sovereignly forms and fills the universe by His authoritative, omnipotent spoken word. Includes verse-by-verse recaps (Jamieson–Fausset–Brown), Strong&apos;s Hebrew word studies, TSK cross-references, active recall checks, and a companion read-along study video.</description>
+      <enclosure url="https://readandstudythebible.github.io/pins/Genesis/genesis_ch001_pin.jpg" length="360838" type="image/jpeg" />
+      <media:content url="https://readandstudythebible.github.io/pins/Genesis/genesis_ch001_pin.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>
