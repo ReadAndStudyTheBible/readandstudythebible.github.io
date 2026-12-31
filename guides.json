@@ -825,20 +825,7 @@
       "pin_bytes": 411850,
       "publish_date": "2027-02-24",
       "youtube_url": ""
-    },
-    {
-      "id": "john_ch001",
-      "book": "John",
-      "book_num": 43,
-      "testament": "NT",
-      "chapter": 1,
-      "chapter_title": "The Word Made Flesh",
-      "big_idea": "Jesus Christ is the eternal Creator who became flesh to reveal God and take away sin.",
-      "verse_count": 51,
-      "pdf_path": "guides/John/John_Chapter_01_Study_Guide.pdf",
-      "pin_path": "pins/John/john_ch001_pin.jpg",
-      "pin_bytes": 344042,
-      "publish_date": "",
+    }
       "youtube_url": ""
     }
   ]
