@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:17:13.662430-05:00",
+  "updated_at": "2026-12-31T21:39:16.448212-05:00",
   "guides": [
     {
       "id": "genesis_ch001",
@@ -824,6 +824,96 @@
       "pin_path": "pins/Matthew/matthew_ch005_pin.jpg",
       "pin_bytes": 411850,
       "publish_date": "2027-02-24",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch006",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 6,
+      "chapter_title": "Sincere Devotion and Kingdom Trust",
+      "big_idea": "Jesus calls disciples to unostentatious worship, sincere prayer, heavenly treasures, and filial freedom from anxiety.",
+      "verse_count": 34,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_06_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch006_pin.jpg",
+      "pin_bytes": 392739,
+      "publish_date": "2027-02-25",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch007",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 7,
+      "chapter_title": "Two Ways and Two Foundations",
+      "big_idea": "Jesus concludes His sermon, demanding heart-level discernment, earnest prayer, and practical obedience.",
+      "verse_count": 29,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_07_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch007_pin.jpg",
+      "pin_bytes": 405715,
+      "publish_date": "2027-02-26",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch008",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 8,
+      "chapter_title": "Authority Over Disease and Nature",
+      "big_idea": "Jesus demonstrates His divine messianic authority over disease, nature, and demonic spirits, demanding total discipleship.",
+      "verse_count": 34,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_08_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch008_pin.jpg",
+      "pin_bytes": 424056,
+      "publish_date": "2027-02-27",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch009",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 9,
+      "chapter_title": "The Physician of Souls",
+      "big_idea": "Jesus exercises divine authority to forgive, heal the afflicted, and gather neglected souls into His harvest.",
+      "verse_count": 38,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_09_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch009_pin.jpg",
+      "pin_bytes": 406344,
+      "publish_date": "2027-02-28",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch010",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 10,
+      "chapter_title": "Commission of the Twelve",
+      "big_idea": "Jesus authorizes and commissions the twelve apostles to proclaim His kingdom amidst earthly opposition and sovereign care.",
+      "verse_count": 42,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_10_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch010_pin.jpg",
+      "pin_bytes": 387904,
+      "publish_date": "2027-03-01",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch011",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 11,
+      "chapter_title": "Messianic Proof and Gentle Rest",
+      "big_idea": "Jesus validates His Messiahship, rebukes unrepentant cities, and offers rest to the weary.",
+      "verse_count": 30,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_11_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch011_pin.jpg",
+      "pin_bytes": 393911,
+      "publish_date": "2027-03-02",
       "youtube_url": ""
     }
   ]
