@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:39:16.448212-05:00",
+  "updated_at": "2027-01-01T07:49:20.750440-05:00",
   "guides": [
     {
       "id": "genesis_ch001",
@@ -12,7 +12,7 @@
       "verse_count": 31,
       "pdf_path": "guides/Genesis/Genesis_Chapter_01_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch001_pin.jpg",
-      "pin_bytes": 360838,
+      "pin_bytes": 306656,
       "publish_date": "2026-12-30",
       "youtube_url": "https://youtu.be/gkRF09eR1ss"
     },
@@ -27,7 +27,7 @@
       "verse_count": 25,
       "pdf_path": "guides/Genesis/Genesis_Chapter_02_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch002_pin.jpg",
-      "pin_bytes": 384584,
+      "pin_bytes": 326102,
       "publish_date": "2027-01-02",
       "youtube_url": "https://youtu.be/phjq1ajzLEQ"
     },
@@ -42,7 +42,7 @@
       "verse_count": 24,
       "pdf_path": "guides/Genesis/Genesis_Chapter_03_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch003_pin.jpg",
-      "pin_bytes": 451413,
+      "pin_bytes": 364251,
       "publish_date": "2027-01-03",
       "youtube_url": "https://youtu.be/VXRGWGmkBtg"
     },
@@ -57,7 +57,7 @@
       "verse_count": 26,
       "pdf_path": "guides/Genesis/Genesis_Chapter_04_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch004_pin.jpg",
-      "pin_bytes": 394682,
+      "pin_bytes": 335285,
       "publish_date": "2027-01-04",
       "youtube_url": "https://youtu.be/wAfyY0S190A"
     },
@@ -72,7 +72,7 @@
       "verse_count": 32,
       "pdf_path": "guides/Genesis/Genesis_Chapter_05_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch005_pin.jpg",
-      "pin_bytes": 380302,
+      "pin_bytes": 326930,
       "publish_date": "2027-01-05",
       "youtube_url": "https://youtu.be/ZT_Sp5K51gk"
     },
@@ -87,7 +87,7 @@
       "verse_count": 22,
       "pdf_path": "guides/Genesis/Genesis_Chapter_06_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch006_pin.jpg",
-      "pin_bytes": 402250,
+      "pin_bytes": 338528,
       "publish_date": "2027-01-06",
       "youtube_url": "https://youtu.be/znWgsk5oenU"
     },
@@ -102,7 +102,7 @@
       "verse_count": 24,
       "pdf_path": "guides/Genesis/Genesis_Chapter_07_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch007_pin.jpg",
-      "pin_bytes": 389162,
+      "pin_bytes": 325715,
       "publish_date": "2027-01-07",
       "youtube_url": "https://youtu.be/vyLWLOJE748"
     },
@@ -117,7 +117,7 @@
       "verse_count": 22,
       "pdf_path": "guides/Genesis/Genesis_Chapter_08_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch008_pin.jpg",
-      "pin_bytes": 386725,
+      "pin_bytes": 327954,
       "publish_date": "2027-01-08",
       "youtube_url": ""
     },
@@ -132,7 +132,7 @@
       "verse_count": 29,
       "pdf_path": "guides/Genesis/Genesis_Chapter_09_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch009_pin.jpg",
-      "pin_bytes": 376694,
+      "pin_bytes": 323786,
       "publish_date": "2027-01-09",
       "youtube_url": ""
     },
@@ -147,7 +147,7 @@
       "verse_count": 32,
       "pdf_path": "guides/Genesis/Genesis_Chapter_10_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch010_pin.jpg",
-      "pin_bytes": 402419,
+      "pin_bytes": 339082,
       "publish_date": "2027-01-10",
       "youtube_url": ""
     },
@@ -162,7 +162,7 @@
       "verse_count": 32,
       "pdf_path": "guides/Genesis/Genesis_Chapter_11_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch011_pin.jpg",
-      "pin_bytes": 391109,
+      "pin_bytes": 330532,
       "publish_date": "2027-01-11",
       "youtube_url": ""
     },
@@ -177,7 +177,7 @@
       "verse_count": 20,
       "pdf_path": "guides/Genesis/Genesis_Chapter_12_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch012_pin.jpg",
-      "pin_bytes": 423049,
+      "pin_bytes": 344616,
       "publish_date": "2027-01-12",
       "youtube_url": ""
     },
@@ -192,7 +192,7 @@
       "verse_count": 18,
       "pdf_path": "guides/Genesis/Genesis_Chapter_13_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch013_pin.jpg",
-      "pin_bytes": 389438,
+      "pin_bytes": 335444,
       "publish_date": "2027-01-13",
       "youtube_url": ""
     },
@@ -207,7 +207,7 @@
       "verse_count": 24,
       "pdf_path": "guides/Genesis/Genesis_Chapter_14_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch014_pin.jpg",
-      "pin_bytes": 378146,
+      "pin_bytes": 322391,
       "publish_date": "2027-01-14",
       "youtube_url": ""
     },
@@ -222,7 +222,7 @@
       "verse_count": 21,
       "pdf_path": "guides/Genesis/Genesis_Chapter_15_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch015_pin.jpg",
-      "pin_bytes": 402721,
+      "pin_bytes": 336119,
       "publish_date": "2027-01-15",
       "youtube_url": ""
     },
@@ -237,7 +237,7 @@
       "verse_count": 16,
       "pdf_path": "guides/Genesis/Genesis_Chapter_16_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch016_pin.jpg",
-      "pin_bytes": 391538,
+      "pin_bytes": 334988,
       "publish_date": "2027-01-16",
       "youtube_url": ""
     },
@@ -252,7 +252,7 @@
       "verse_count": 27,
       "pdf_path": "guides/Genesis/Genesis_Chapter_17_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch017_pin.jpg",
-      "pin_bytes": 372712,
+      "pin_bytes": 319959,
       "publish_date": "2027-01-17",
       "youtube_url": ""
     },
@@ -267,7 +267,7 @@
       "verse_count": 33,
       "pdf_path": "guides/Genesis/Genesis_Chapter_18_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch018_pin.jpg",
-      "pin_bytes": 417857,
+      "pin_bytes": 348466,
       "publish_date": "2027-01-18",
       "youtube_url": ""
     },
@@ -282,7 +282,7 @@
       "verse_count": 38,
       "pdf_path": "guides/Genesis/Genesis_Chapter_19_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch019_pin.jpg",
-      "pin_bytes": 389605,
+      "pin_bytes": 331498,
       "publish_date": "2027-01-19",
       "youtube_url": ""
     },
@@ -297,7 +297,7 @@
       "verse_count": 18,
       "pdf_path": "guides/Genesis/Genesis_Chapter_20_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch020_pin.jpg",
-      "pin_bytes": 391501,
+      "pin_bytes": 334310,
       "publish_date": "2027-01-20",
       "youtube_url": ""
     },
@@ -312,7 +312,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Genesis/Genesis_Chapter_21_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch021_pin.jpg",
-      "pin_bytes": 393587,
+      "pin_bytes": 336687,
       "publish_date": "2027-01-21",
       "youtube_url": ""
     },
@@ -327,7 +327,7 @@
       "verse_count": 24,
       "pdf_path": "guides/Genesis/Genesis_Chapter_22_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch022_pin.jpg",
-      "pin_bytes": 406270,
+      "pin_bytes": 342451,
       "publish_date": "2027-01-22",
       "youtube_url": ""
     },
@@ -342,7 +342,7 @@
       "verse_count": 20,
       "pdf_path": "guides/Genesis/Genesis_Chapter_23_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch023_pin.jpg",
-      "pin_bytes": 387084,
+      "pin_bytes": 339207,
       "publish_date": "2027-01-23",
       "youtube_url": ""
     },
@@ -357,7 +357,7 @@
       "verse_count": 67,
       "pdf_path": "guides/Genesis/Genesis_Chapter_24_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch024_pin.jpg",
-      "pin_bytes": 393362,
+      "pin_bytes": 332880,
       "publish_date": "2027-01-24",
       "youtube_url": ""
     },
@@ -372,7 +372,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Genesis/Genesis_Chapter_25_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch025_pin.jpg",
-      "pin_bytes": 387192,
+      "pin_bytes": 331810,
       "publish_date": "2027-01-25",
       "youtube_url": ""
     },
@@ -387,7 +387,7 @@
       "verse_count": 35,
       "pdf_path": "guides/Genesis/Genesis_Chapter_26_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch026_pin.jpg",
-      "pin_bytes": 388769,
+      "pin_bytes": 328789,
       "publish_date": "2027-01-26",
       "youtube_url": ""
     },
@@ -402,7 +402,7 @@
       "verse_count": 46,
       "pdf_path": "guides/Genesis/Genesis_Chapter_27_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch027_pin.jpg",
-      "pin_bytes": 400903,
+      "pin_bytes": 337897,
       "publish_date": "2027-01-27",
       "youtube_url": ""
     },
@@ -417,7 +417,7 @@
       "verse_count": 22,
       "pdf_path": "guides/Genesis/Genesis_Chapter_28_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch028_pin.jpg",
-      "pin_bytes": 391708,
+      "pin_bytes": 326782,
       "publish_date": "2027-01-28",
       "youtube_url": ""
     },
@@ -432,7 +432,7 @@
       "verse_count": 35,
       "pdf_path": "guides/Genesis/Genesis_Chapter_29_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch029_pin.jpg",
-      "pin_bytes": 395131,
+      "pin_bytes": 339031,
       "publish_date": "2027-01-29",
       "youtube_url": ""
     },
@@ -447,7 +447,7 @@
       "verse_count": 43,
       "pdf_path": "guides/Genesis/Genesis_Chapter_30_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch030_pin.jpg",
-      "pin_bytes": 364058,
+      "pin_bytes": 315771,
       "publish_date": "2027-01-30",
       "youtube_url": ""
     },
@@ -462,7 +462,7 @@
       "verse_count": 55,
       "pdf_path": "guides/Genesis/Genesis_Chapter_31_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch031_pin.jpg",
-      "pin_bytes": 396903,
+      "pin_bytes": 338258,
       "publish_date": "2027-01-31",
       "youtube_url": ""
     },
@@ -477,7 +477,7 @@
       "verse_count": 32,
       "pdf_path": "guides/Genesis/Genesis_Chapter_32_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch032_pin.jpg",
-      "pin_bytes": 387877,
+      "pin_bytes": 325644,
       "publish_date": "2027-02-01",
       "youtube_url": ""
     },
@@ -492,7 +492,7 @@
       "verse_count": 20,
       "pdf_path": "guides/Genesis/Genesis_Chapter_33_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch033_pin.jpg",
-      "pin_bytes": 398520,
+      "pin_bytes": 339305,
       "publish_date": "2027-02-02",
       "youtube_url": ""
     },
@@ -507,7 +507,7 @@
       "verse_count": 31,
       "pdf_path": "guides/Genesis/Genesis_Chapter_34_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch034_pin.jpg",
-      "pin_bytes": 396808,
+      "pin_bytes": 332597,
       "publish_date": "2027-02-03",
       "youtube_url": ""
     },
@@ -522,7 +522,7 @@
       "verse_count": 29,
       "pdf_path": "guides/Genesis/Genesis_Chapter_35_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch035_pin.jpg",
-      "pin_bytes": 432400,
+      "pin_bytes": 351951,
       "publish_date": "2027-02-04",
       "youtube_url": ""
     },
@@ -537,7 +537,7 @@
       "verse_count": 43,
       "pdf_path": "guides/Genesis/Genesis_Chapter_36_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch036_pin.jpg",
-      "pin_bytes": 415751,
+      "pin_bytes": 347791,
       "publish_date": "2027-02-05",
       "youtube_url": ""
     },
@@ -552,7 +552,7 @@
       "verse_count": 36,
       "pdf_path": "guides/Genesis/Genesis_Chapter_37_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch037_pin.jpg",
-      "pin_bytes": 423240,
+      "pin_bytes": 355114,
       "publish_date": "2027-02-06",
       "youtube_url": ""
     },
@@ -567,7 +567,7 @@
       "verse_count": 30,
       "pdf_path": "guides/Genesis/Genesis_Chapter_38_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch038_pin.jpg",
-      "pin_bytes": 433856,
+      "pin_bytes": 360812,
       "publish_date": "2027-02-07",
       "youtube_url": ""
     },
@@ -582,7 +582,7 @@
       "verse_count": 23,
       "pdf_path": "guides/Genesis/Genesis_Chapter_39_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch039_pin.jpg",
-      "pin_bytes": 374465,
+      "pin_bytes": 323718,
       "publish_date": "2027-02-08",
       "youtube_url": ""
     },
@@ -597,7 +597,7 @@
       "verse_count": 23,
       "pdf_path": "guides/Genesis/Genesis_Chapter_40_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch040_pin.jpg",
-      "pin_bytes": 388013,
+      "pin_bytes": 331166,
       "publish_date": "2027-02-09",
       "youtube_url": ""
     },
@@ -612,7 +612,7 @@
       "verse_count": 57,
       "pdf_path": "guides/Genesis/Genesis_Chapter_41_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch041_pin.jpg",
-      "pin_bytes": 389091,
+      "pin_bytes": 330740,
       "publish_date": "2027-02-10",
       "youtube_url": ""
     },
@@ -627,7 +627,7 @@
       "verse_count": 38,
       "pdf_path": "guides/Genesis/Genesis_Chapter_42_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch042_pin.jpg",
-      "pin_bytes": 394732,
+      "pin_bytes": 331425,
       "publish_date": "2027-02-11",
       "youtube_url": ""
     },
@@ -642,7 +642,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Genesis/Genesis_Chapter_43_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch043_pin.jpg",
-      "pin_bytes": 418884,
+      "pin_bytes": 354345,
       "publish_date": "2027-02-12",
       "youtube_url": ""
     },
@@ -657,7 +657,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Genesis/Genesis_Chapter_44_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch044_pin.jpg",
-      "pin_bytes": 410107,
+      "pin_bytes": 347216,
       "publish_date": "2027-02-13",
       "youtube_url": ""
     },
@@ -672,7 +672,7 @@
       "verse_count": 28,
       "pdf_path": "guides/Genesis/Genesis_Chapter_45_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch045_pin.jpg",
-      "pin_bytes": 398845,
+      "pin_bytes": 337525,
       "publish_date": "2027-02-14",
       "youtube_url": ""
     },
@@ -687,7 +687,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Genesis/Genesis_Chapter_46_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch046_pin.jpg",
-      "pin_bytes": 388854,
+      "pin_bytes": 331873,
       "publish_date": "2027-02-15",
       "youtube_url": ""
     },
@@ -702,7 +702,7 @@
       "verse_count": 31,
       "pdf_path": "guides/Genesis/Genesis_Chapter_47_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch047_pin.jpg",
-      "pin_bytes": 397429,
+      "pin_bytes": 338217,
       "publish_date": "2027-02-16",
       "youtube_url": ""
     },
@@ -717,7 +717,7 @@
       "verse_count": 22,
       "pdf_path": "guides/Genesis/Genesis_Chapter_48_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch048_pin.jpg",
-      "pin_bytes": 377065,
+      "pin_bytes": 325624,
       "publish_date": "2027-02-17",
       "youtube_url": ""
     },
@@ -732,7 +732,7 @@
       "verse_count": 33,
       "pdf_path": "guides/Genesis/Genesis_Chapter_49_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch049_pin.jpg",
-      "pin_bytes": 396349,
+      "pin_bytes": 338632,
       "publish_date": "2027-02-18",
       "youtube_url": ""
     },
@@ -747,7 +747,7 @@
       "verse_count": 26,
       "pdf_path": "guides/Genesis/Genesis_Chapter_50_Study_Guide.pdf",
       "pin_path": "pins/Genesis/genesis_ch050_pin.jpg",
-      "pin_bytes": 417371,
+      "pin_bytes": 355475,
       "publish_date": "2027-02-19",
       "youtube_url": ""
     },
@@ -762,7 +762,7 @@
       "verse_count": 25,
       "pdf_path": "guides/Matthew/Matthew_Chapter_01_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch001_pin.jpg",
-      "pin_bytes": 382252,
+      "pin_bytes": 325304,
       "publish_date": "2027-02-20",
       "youtube_url": ""
     },
@@ -777,7 +777,7 @@
       "verse_count": 23,
       "pdf_path": "guides/Matthew/Matthew_Chapter_02_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch002_pin.jpg",
-      "pin_bytes": 414067,
+      "pin_bytes": 349247,
       "publish_date": "2027-02-21",
       "youtube_url": ""
     },
@@ -792,7 +792,7 @@
       "verse_count": 17,
       "pdf_path": "guides/Matthew/Matthew_Chapter_03_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch003_pin.jpg",
-      "pin_bytes": 421876,
+      "pin_bytes": 359013,
       "publish_date": "2027-02-22",
       "youtube_url": ""
     },
@@ -807,7 +807,7 @@
       "verse_count": 25,
       "pdf_path": "guides/Matthew/Matthew_Chapter_04_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch004_pin.jpg",
-      "pin_bytes": 376326,
+      "pin_bytes": 324539,
       "publish_date": "2027-02-23",
       "youtube_url": ""
     },
@@ -822,7 +822,7 @@
       "verse_count": 48,
       "pdf_path": "guides/Matthew/Matthew_Chapter_05_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch005_pin.jpg",
-      "pin_bytes": 411850,
+      "pin_bytes": 343099,
       "publish_date": "2027-02-24",
       "youtube_url": ""
     },
@@ -837,7 +837,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Matthew/Matthew_Chapter_06_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch006_pin.jpg",
-      "pin_bytes": 392739,
+      "pin_bytes": 337057,
       "publish_date": "2027-02-25",
       "youtube_url": ""
     },
@@ -852,7 +852,7 @@
       "verse_count": 29,
       "pdf_path": "guides/Matthew/Matthew_Chapter_07_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch007_pin.jpg",
-      "pin_bytes": 405715,
+      "pin_bytes": 341871,
       "publish_date": "2027-02-26",
       "youtube_url": ""
     },
@@ -867,7 +867,7 @@
       "verse_count": 34,
       "pdf_path": "guides/Matthew/Matthew_Chapter_08_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch008_pin.jpg",
-      "pin_bytes": 424056,
+      "pin_bytes": 354961,
       "publish_date": "2027-02-27",
       "youtube_url": ""
     },
@@ -882,7 +882,7 @@
       "verse_count": 38,
       "pdf_path": "guides/Matthew/Matthew_Chapter_09_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch009_pin.jpg",
-      "pin_bytes": 406344,
+      "pin_bytes": 342053,
       "publish_date": "2027-02-28",
       "youtube_url": ""
     },
@@ -897,7 +897,7 @@
       "verse_count": 42,
       "pdf_path": "guides/Matthew/Matthew_Chapter_10_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch010_pin.jpg",
-      "pin_bytes": 387904,
+      "pin_bytes": 333739,
       "publish_date": "2027-03-01",
       "youtube_url": ""
     },
@@ -912,8 +912,23 @@
       "verse_count": 30,
       "pdf_path": "guides/Matthew/Matthew_Chapter_11_Study_Guide.pdf",
       "pin_path": "pins/Matthew/matthew_ch011_pin.jpg",
-      "pin_bytes": 393911,
+      "pin_bytes": 335916,
       "publish_date": "2027-03-02",
+      "youtube_url": ""
+    },
+    {
+      "id": "matthew_ch012",
+      "book": "Matthew",
+      "book_num": 40,
+      "testament": "NT",
+      "chapter": 12,
+      "chapter_title": "Lord of the Sabbath",
+      "big_idea": "Jesus asserts His divine authority over the Sabbath, demonic powers, and religious hypocrisy.",
+      "verse_count": 50,
+      "pdf_path": "guides/Matthew/Matthew_Chapter_12_Study_Guide.pdf",
+      "pin_path": "pins/Matthew/matthew_ch012_pin.jpg",
+      "pin_bytes": 351675,
+      "publish_date": "2027-03-03",
       "youtube_url": ""
     }
   ]
